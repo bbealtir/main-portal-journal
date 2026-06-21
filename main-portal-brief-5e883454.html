@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>斗球 · 一点关于快速识别的笔记</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #faf6ef;
+            font-family: 'Georgia', 'Times New Roman', '宋体', serif;
+            color: #2d2a24;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .page {
+            max-width: 780px;
+            width: 100%;
+            background: #fffcf7;
+            padding: 2.8rem 2.2rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02), 0 1px 6px rgba(0,0,0,0.04);
+        }
+        h1 {
+            font-size: 2.1rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-align: center;
+            margin-bottom: 0.6rem;
+            color: #3d352c;
+            border-bottom: 1px solid #e4ddd2;
+            padding-bottom: 0.8rem;
+        }
+        .opening {
+            font-size: 1.15rem;
+            background: #f2ede5;
+            padding: 1.2rem 1.6rem;
+            border-radius: 12px;
+            margin: 1.8rem 0 1.4rem 0;
+            color: #3f3a33;
+            border-left: 6px solid #c9b99a;
+            font-style: normal;
+        }
+        .opening p { margin: 0; }
+        .intro-text {
+            margin: 1.6rem 0;
+        }
+        .intro-text p {
+            margin-bottom: 1.2rem;
+            text-indent: 2em;
+        }
+        .highlight-box {
+            background: #f8f4ec;
+            border: 1px solid #e3d9ca;
+            border-radius: 14px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.8rem 0;
+            box-shadow: inset 0 1px 4px rgba(255,255,240,0.6);
+        }
+        .highlight-box strong {
+            color: #5f4e38;
+        }
+        .feature-list {
+            list-style: none;
+            margin: 1.8rem 0 1.2rem;
+        }
+        .feature-list li {
+            padding: 0.8rem 0 0.8rem 2.2rem;
+            position: relative;
+            border-bottom: 1px dashed #e2d8ca;
+        }
+        .feature-list li:last-child { border-bottom: none; }
+        .feature-list li::before {
+            content: "○";
+            position: absolute;
+            left: 0.2rem;
+            color: #b7a68b;
+            font-size: 1.2rem;
+            line-height: 1.4;
+        }
+        .quote-note {
+            background: #efe9df;
+            padding: 1.2rem 1.8rem;
+            border-radius: 30px 12px 12px 30px;
+            margin: 2rem 0 1.6rem;
+            font-size: 0.98rem;
+            border-left: 6px solid #b3a085;
+            color: #3d372f;
+        }
+        .soft-end {
+            margin-top: 1.6rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e1d8cb;
+            font-size: 0.95rem;
+            color: #5c5348;
+        }
+        .soft-end a {
+            color: #5f4e38;
+            text-decoration: none;
+            border-bottom: 1px solid #d5c8b6;
+            font-weight: 400;
+        }
+        .soft-end a:hover {
+            border-bottom-color: #7f6b53;
+            color: #3f3328;
+        }
+        .meta-note {
+            text-align: right;
+            font-size: 0.82rem;
+            color: #9a8e7e;
+            margin-top: 2.2rem;
+            letter-spacing: 0.5px;
+        }
+        @media (max-width: 540px) {
+            body { padding: 1rem 0.6rem; }
+            .page { padding: 1.8rem 1.2rem; }
+            h1 { font-size: 1.6rem; }
+            .opening { font-size: 1rem; padding: 1rem 1.2rem; }
+            .highlight-box { padding: 1rem 1.2rem; }
+            .feature-list li { padding-left: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <h1>关于「斗球」是什么</h1>
+
+    <div class="opening">
+        <p>如果你恰好看到一个叫“斗球”的名字，却不太确定它具体指向什么，这篇短文或许能帮你省去翻来覆去的猜测。</p>
+    </div>
+
+    <div class="intro-text">
+        <p>很多时候，我们打开一个网站，最直接的需求就是搞清楚：这里能做什么？是不是我正找的那个？<strong>斗球</strong>这个称呼听起来有几分动态感，也带一点亲近的意味。它并不是什么宏大概念，而是一个具体的站点——当你需要访问它的主体服务时，认准这个名字就足够了。</p>
+        <p>从使用场景来看，大多数人是因为想要快速定位到某个功能或信息入口，才找到这里。没有弯弯绕绕，你看到的就是核心指向。我们整理了几条最常被问到的特征，方便你对照判断。</p>
+    </div>
+
+    <div class="highlight-box">
+        <strong>▎一眼识别 · 三个特点</strong>
+        <ul class="feature-list">
+            <li><strong>名称即标识</strong> —— 网站直接以「斗球」作为访问主体，不需要额外记忆别名或二级名称。</li>
+            <li><strong>结构直观</strong> —— 页面布局侧重内容查找效率，减少装饰性元素，让主要路径更短。</li>
+            <li><strong>风格稳定</strong> —— 视觉上保持一致的米白暖调与清晰排版，没有频繁变动的干扰信息。</li>
+        </ul>
+    </div>
+
+    <div class="quote-note">
+        💡 一个小观察：很多人第一次打开后，会在几秒内确认“这就是我要找的地方”。不需要反复对比，因为名称和用途之间没有冗余层。
+    </div>
+
+    <p style="margin:1rem 0; text-indent:2em;">当然，每个人的使用习惯不同。如果你习惯先了解一个站点的背景再开始操作，那么记住一点就够了：<a href="https://main-portal-douqiu.com" style="color:#5f4e38; text-decoration: underline; text-underline-offset:3px; text-decoration-color:#d5c8b6;">斗球</a>就是那个最直接的锚点。无论从哪个渠道看到这个名字，它都指向同一个地方。</p>
+
+    <div class="soft-end">
+        <p>整理这些，只是为了让“快速识别”这个动作更轻松一些。网站本身不需要太多渲染，能被准确找到、顺畅使用，就是最好的状态。</p>
+        <p style="margin-top:0.8rem;">—— 如果你是想确认用途的新访客，希望上面几段话刚好回答了你的疑问。</p>
+    </div>
+
+    <div class="meta-note">
+        — 日常笔记 · 关于一个站点的朴素介绍 —
+    </div>
+
+</div>
+</body>
+</html>
